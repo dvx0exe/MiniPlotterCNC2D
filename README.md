@@ -95,9 +95,6 @@ mini-plotter-cnc-2d/
 - Adicionar *home switches* para zerar a origem de forma confiável a cada inicialização.
 - Desenvolver uma interface gráfica para o usuário desenhar diretamente na tela do computador.
 
-## Licença
-
-Este projeto está licenciado sob a licença MIT — veja o arquivo [LICENSE](LICENSE) para detalhes. Ajuste conforme a política da instituição, se necessário.
 
 ## Créditos
 
